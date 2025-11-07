@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英雄联盟全球总决赛 2025 S15 - 赛程看板</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        // 动态添加带时间戳的CSS链接防止缓存
+        const timestamp = Date.now();
+        const dynamicCSS = document.createElement('link');
+        dynamicCSS.rel = 'stylesheet';
+        dynamicCSS.href = `styles.css?v=${timestamp}`;
+        document.head.appendChild(dynamicCSS);
+        
+        // 移除原始CSS链接
+        const originalCSS = document.querySelector('link[href="styles.css"]');
+        if (originalCSS) {
+            originalCSS.remove();
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- 超级酷炫交互效果 -->
+    <link rel="stylesheet" href="interactive-effects.css">
+    <script>
+        // 动态加载交互效果CSS
+        const interactiveCSS = document.createElement('link');
+        interactiveCSS.rel = 'stylesheet';
+        interactiveCSS.href = `interactive-effects.css?v=${Date.now()}`;
+        document.head.appendChild(interactiveCSS);
+    </script>
+</head>
+<body>
+    <div class="background-video">
+        <div class="video-overlay"></div>
+    </div>
+    
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🏆 Worlds 2025</h1>
+                <span class="subtitle">英雄联盟全球总决赛 S15</span>
+            </div>
+            <nav class="nav">
+                <a href="#schedule" class="nav-link active" data-text="赛程表">赛程表</a>
+                <a href="#live" class="nav-link" data-text="直播观看">直播观看</a>
+                <a href="#venues" class="nav-link" data-text="赛事场馆">赛事场馆</a>
+                <a href="#teams" class="nav-link" data-text="参赛队伍">参赛队伍</a>
+                <a href="#tickets" class="nav-link" data-text="购票信息">购票信息</a>
+                <a href="#history" class="nav-link" data-text="历届冠军">历届冠军</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 主横幅 -->
+        <section class="main-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <div class="banner-icon">🎮</div>
+                    <div class="banner-info">
+                        <h2>2025英雄联盟全球总决赛</h2>
+                        <div class="banner-subtitle" data-text="S15 · 重回中国">S15 · 重回中国</div>
+                        <div class="banner-date">2025年10月14日 - 11月9日</div>
+                        <div class="banner-locations">
+                            <span class="location">📍 北京</span>
+                            <span class="location">📍 上海</span>
+                            <span class="location">📍 成都</span>
+                        </div>
+                    </div>
+                    <div class="banner-trophy">🏆</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 赛程表 -->
+        <section id="schedule" class="schedule-section">
+            <div class="container">
+                <h2 class="section-title">📅 比赛赛程</h2>
+                
+                <div class="tournament-timeline">
+                    <div class="phase-card upcoming">
+                        <div class="phase-header">
+                            <h3>入围赛</h3>
+                            <div class="phase-status">🔜 即将开始</div>
+                        </div>
+                        <div class="phase-details">
+                            <div class="phase-date">📅 2025年10月14日</div>
+                            <div class="phase-venue">🏟️ 北京智慧电竞赛事中心</div>
+                            <div class="phase-format">BO5 对决</div>
+                            <div class="phase-description">LPL第四种子 vs LCK第四种子</div>
+                        </div>
+                    </div>
+                    
+                    <div class="phase-card upcoming">
+                        <div class="phase-header">
+                            <h3>瑞士轮阶段</h3>
+                            <div class="phase-status">🔜 即将开始</div>
+                        </div>
+                        <div class="phase-details">
+                            <div class="phase-date">📅 2025年10月15日 - 10月25日</div>
+                            <div class="phase-venue">🏟️ 北京智慧电竞赛事中心</div>
+                            <div class="phase-format">16支队伍 · 瑞士轮制</div>
+                            <div class="phase-description">16强争夺8个淘汰赛席位</div>
+                        </div>
+                    </div>
+                    
+                    <div class="phase-card upcoming">
+                        <div class="phase-header">
+                            <h3>八强淘汰赛</h3>
+                            <div class="phase-status">🔜 即将开始</div>
+                        </div>
+                        <div class="phase-details">
+                            <div class="phase-date">📅 2025年10月28日 - 10月31日</div>
+                            <div class="phase-venue">🏟️ 上海梅赛德斯-奔驰文化中心</div>
+                            <div class="phase-format">BO5 单败淘汰</div>
+                            <div class="phase-description">8支队伍争夺4强席位</div>
+                        </div>
+                    </div>
+                    
+                    <div class="phase-card upcoming">
+                        <div class="phase-header">
+                            <h3>四强半决赛</h3>
+                            <div class="phase-status">🔜 即将开始</div>
+                        </div>
+                        <div class="phase-details">
+                            <div class="phase-date">📅 2025年11月1日 - 11月2日</div>
+                            <div class="phase-venue">🏟️ 上海梅赛德斯-奔驰文化中心</div>
+                            <div class="phase-format">BO5 单败淘汰</div>
+                            <div class="phase-description">4支队伍争夺总决赛席位</div>
+                        </div>
+                    </div>
+                    
+                    <div class="phase-card final">
+                        <div class="phase-header">
+                            <h3>🏆 总决赛</h3>
+                            <div class="phase-status">👑 巅峰对决</div>
+                        </div>
+                        <div class="phase-details">
+                            <div class="phase-date">📅 2025年11月9日</div>
+                            <div class="phase-venue">🏟️ 成都东安湖体育公园多功能体育馆</div>
+                            <div class="phase-format">BO5 冠军决战</div>
+                            <div class="phase-description">2支队伍争夺S15世界冠军</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 直播观看 -->
+        <section id="live" class="live-section">
+            <div class="container">
+                <h2 class="section-title">📺 直播观看</h2>
+                
+                <div class="live-status">
+                    <div class="live-indicator">
+                        <div class="live-dot"></div>
+                        <span class="live-text">比赛即将开始</span>
+                    </div>
+                    <div class="live-time-info">
+                        <span class="next-match">下一场比赛：2025年10月14日 18:00</span>
+                    </div>
+                </div>
+
+                <div class="streaming-platforms">
+                    <h3>🎥 官方直播平台</h3>
+                    <div class="platforms-grid">
+                        <div class="platform-card official">
+                            <div class="platform-icon">📺</div>
+                            <h4>官方直播</h4>
+                            <p>Riot Games 官方频道</p>
+                            <div class="platform-links">
+                                <a href="https://lolesports.com/live" target="_blank" class="platform-link">lolesports.com</a>
+                                <a href="https://www.twitch.tv/riotgames" target="_blank" class="platform-link">Twitch</a>
+                                <a href="https://www.youtube.com/riotgames" target="_blank" class="platform-link">YouTube</a>
+                            </div>
+                        </div>
+                        
+                        <div class="platform-card">
+                            <div class="platform-icon">🇨🇳</div>
+                            <h4>中文解说</h4>
+                            <p>中文官方解说频道</p>
+                            <div class="platform-links">
+                                <a href="https://lpl.qq.com/es/live.shtml" target="_blank" class="platform-link">腾讯体育</a>
+                                <a href="https://www.huya.com/lpl" target="_blank" class="platform-link">虎牙直播</a>
+                                <a href="https://www.douyu.com/lpl" target="_blank" class="platform-link">斗鱼直播</a>
+                            </div>
+                        </div>
+                        
+                        <div class="platform-card">
+                            <div class="platform-icon">📱</div>
+                            <h4>移动端观看</h4>
+                            <p>手机APP直播</p>
+                            <div class="platform-links">
+                                <a href="#" class="platform-link app-link">掌上英雄联盟</a>
+                                <a href="#" class="platform-link app-link">虎牙手机版</a>
+                                <a href="#" class="platform-link app-link">斗鱼手机版</a>
+                            </div>
+                        </div>
+                        
+                        <div class="platform-card">
+                            <div class="platform-icon">🌍</div>
+                            <h4>国际频道</h4>
+                            <p>多语言解说</p>
+                            <div class="platform-links">
+                                <a href="https://www.twitch.tv/riotgames" target="_blank" class="platform-link">英语 (EN)</a>
+                                <a href="https://www.twitch.tv/riotgamesjp" target="_blank" class="platform-link">日语 (JP)</a>
+                                <a href="https://www.twitch.tv/riotgameskr" target="_blank" class="platform-link">韩语 (KR)</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="live-schedule">
+                    <h3>📅 今日直播安排</h3>
+                    <div class="schedule-today">
+                        <div class="match-item upcoming">
+                            <div class="match-time">18:00</div>
+                            <div class="match-info">
+                                <div class="match-teams">入围赛：LPL #4 vs LCK #4</div>
+                                <div class="match-format">BO5 对决</div>
+                            </div>
+                            <div class="match-status">即将开始</div>
+                        </div>
+                        
+                        <div class="match-item">
+                            <div class="match-time">21:00</div>
+                            <div class="match-info">
+                                <div class="match-teams">赛后分析和采访</div>
+                                <div class="match-format">官方节目</div>
+                            </div>
+                            <div class="match-status">预定</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="live-features">
+                    <h3>🎯 观赛功能</h3>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">🎮</div>
+                            <h4>多视角观看</h4>
+                            <p>选手第一视角、导播视角任意切换</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">📊</div>
+                            <h4>实时数据</h4>
+                            <p>经济差距、装备对比、伤害统计</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">💬</div>
+                            <h4>弹幕互动</h4>
+                            <p>与全球观众实时交流讨论</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <div class="feature-icon">🏆</div>
+                            <h4>预测系统</h4>
+                            <p>比赛结果预测，赢取积分奖励</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="viewing-guide">
+                    <h3>📖 观赛指南</h3>
+                    <div class="guide-content">
+                        <div class="guide-section">
+                            <h4>🕐 时间安排</h4>
+                            <ul>
+                                <li>入围赛：每日18:00开始</li>
+                                <li>瑞士轮：每日16:00-22:00</li>
+                                <li>淘汰赛：周末14:00开始</li>
+                                <li>总决赛：11月9日19:00</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="guide-section">
+                            <h4>📱 观看建议</h4>
+                            <ul>
+                                <li>建议使用高清画质观看比赛</li>
+                                <li>移动端可下载官方APP获得最佳体验</li>
+                                <li>开启弹幕与全球观众互动</li>
+                                <li>关注官方社交媒体获取最新资讯</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="guide-section">
+                            <h4>🎁 观赛福利</h4>
+                            <ul>
+                                <li>观看直播可获得游戏内奖励</li>
+                                <li>参与预测赢取限定皮肤</li>
+                                <li>分享直播链接获得积分</li>
+                                <li>完成观赛任务解锁特殊图标</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="live-chat">
+                    <div class="chat-header">
+                        <h4>💬 实时讨论</h4>
+                        <span class="online-count">🟢 在线观众: 125,847</span>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="chat-message">
+                            <span class="username">电竞迷2025</span>
+                            <span class="message">S15终于要开始了！期待中国队伍的表现！</span>
+                        </div>
+                        <div class="chat-message">
+                            <span class="username">LOL老玩家</span>
+                            <span class="message">成都总决赛一定要去现场看！</span>
+                        </div>
+                        <div class="chat-message">
+                            <span class="username">BLG粉丝</span>
+                            <span class="message">BLG冲冲冲！今年就是夺冠年！</span>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" placeholder="发送消息参与讨论..." class="message-input">
+                        <button class="send-btn">发送</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 赛事场馆 -->
+        <section id="venues" class="venues-section">
+            <div class="container">
+                <h2 class="section-title">🏟️ 赛事场馆</h2>
+                
+                <div class="venues-grid">
+                    <div class="venue-card">
+                        <div class="venue-city">🏙️ 北京</div>
+                        <h3>北京智慧电竞赛事中心</h3>
+                        <div class="venue-events">
+                            <div class="venue-event">入围赛 (10月14日)</div>
+                            <div class="venue-event">瑞士轮 (10月15日-25日)</div>
+                        </div>
+                        <div class="venue-capacity">容量: 专业电竞场馆</div>
+                    </div>
+                    
+                    <div class="venue-card">
+                        <div class="venue-city">🌆 上海</div>
+                        <h3>梅赛德斯-奔驰文化中心</h3>
+                        <div class="venue-events">
+                            <div class="venue-event">八强赛 (10月28日-31日)</div>
+                            <div class="venue-event">半决赛 (11月1日-2日)</div>
+                        </div>
+                        <div class="venue-capacity">容量: 18,000人</div>
+                    </div>
+                    
+                    <div class="venue-card final-venue">
+                        <div class="venue-city">🎋 成都</div>
+                        <h3>东安湖体育公园多功能体育馆</h3>
+                        <div class="venue-events">
+                            <div class="venue-event final-event">🏆 总决赛 (11月9日)</div>
+                        </div>
+                        <div class="venue-capacity">容量: 专业体育场馆</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 参赛队伍 -->
+        <section id="teams" class="teams-section">
+            <div class="container">
+                <h2 class="section-title">⚔️ 参赛队伍</h2>
+                <div class="teams-info">
+                    <div class="total-teams">
+                        <span class="teams-count">17</span>
+                        <span class="teams-label">支参赛队伍</span>
+                    </div>
+                </div>
+                
+                <div class="regions">
+                    <div class="region">
+                        <h3>🇨🇳 LPL (中国大陆)</h3>
+                        <div class="region-quota">4个席位 (3基础+1季中表现)</div>
+                        <div class="team-list">
+                            <div class="team-item seed1">第一种子: BLG</div>
+                            <div class="team-item seed2">第二种子: 待定</div>
+                            <div class="team-item seed3">第三种子: 待定</div>
+                            <div class="team-item seed4">第四种子: 待定</div>
+                        </div>
+                    </div>
+                    
+                    <div class="region">
+                        <h3>🇰🇷 LCK (韩国)</h3>
+                        <div class="region-quota">4个席位 (3基础+1季中冠军)</div>
+                        <div class="team-list">
+                            <div class="team-item seed1">第一种子: 待定</div>
+                            <div class="team-item seed2">第二种子: 待定</div>
+                            <div class="team-item seed3">第三种子: 待定</div>
+                            <div class="team-item seed4">第四种子: 待定</div>
+                        </div>
+                    </div>
+                    
+                    <div class="region">
+                        <h3>🌏 LCP (太平洋)</h3>
+                        <div class="region-quota">3个席位</div>
+                        <div class="team-list">
+                            <div class="team-item">PSG Talon</div>
+                            <div class="team-item">CFO (中信飞牡蛎)</div>
+                            <div class="team-item">TSW</div>
+                        </div>
+                    </div>
+                    
+                    <div class="region">
+                        <h3>🇪🇺 LEC (欧洲)</h3>
+                        <div class="region-quota">3个席位</div>
+                        <div class="team-list">
+                            <div class="team-item">G2 Esports</div>
+                            <div class="team-item">MAD Lions</div>
+                            <div class="team-item">待定</div>
+                        </div>
+                    </div>
+                    
+                    <div class="region">
+                        <h3>🌎 LTA (美洲)</h3>
+                        <div class="region-quota">3个席位</div>
+                        <div class="team-list">
+                            <div class="team-item">FlyQuest</div>
+                            <div class="team-item">VIVO Keyd Stars</div>
+                            <div class="team-item">待定</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 购票信息 -->
+        <section id="tickets" class="tickets-section">
+            <div class="container">
+                <h2 class="section-title">🎫 购票信息</h2>
+                
+                <div class="tickets-grid">
+                    <div class="ticket-card">
+                        <h3>北京站 - 瑞士轮</h3>
+                        <div class="ticket-date">10月15日-25日</div>
+                        <div class="ticket-venue">北京智慧电竞赛事中心</div>
+                        <div class="ticket-prices">
+                            <div class="price-tier">1级座位: ¥488</div>
+                            <div class="price-tier">2级座位: ¥388</div>
+                        </div>
+                        <div class="ticket-sale">开售时间: 9月19日 10:00</div>
+                        <div class="ticket-note">实名制购票，不得转售</div>
+                    </div>
+                    
+                    <div class="ticket-card">
+                        <h3>上海站 - 淘汰赛</h3>
+                        <div class="ticket-date">10月28日-11月2日</div>
+                        <div class="ticket-venue">梅赛德斯-奔驰文化中心</div>
+                        <div class="ticket-prices">
+                            <div class="price-tier">VIP座位: ¥1,788</div>
+                            <div class="price-tier">1级座位: ¥1,388</div>
+                            <div class="price-tier">2级座位: ¥1,188</div>
+                            <div class="price-tier">3级座位: ¥888</div>
+                        </div>
+                        <div class="ticket-sale">开售时间: 10月3日 11:00</div>
+                        <div class="ticket-note">每人限购2张</div>
+                    </div>
+                    
+                    <div class="ticket-card final-ticket">
+                        <h3>🏆 成都站 - 总决赛</h3>
+                        <div class="ticket-date">11月9日</div>
+                        <div class="ticket-venue">东安湖体育公园</div>
+                        <div class="ticket-prices">
+                            <div class="price-tier premium">VIP席位: 待公布</div>
+                            <div class="price-tier">票价信息即将公布</div>
+                        </div>
+                        <div class="ticket-sale">开售时间: 待公布</div>
+                        <div class="ticket-note">最高规格体验</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 历届冠军 -->
+        <section id="history" class="history-section">
+            <div class="container">
+                <h2 class="section-title">🏆 历届冠军</h2>
+                
+                <div class="champions-timeline">
+                    <div class="champion-year upcoming">
+                        <div class="year">2025</div>
+                        <div class="champion">S15</div>
+                        <div class="champion-status">待定</div>
+                    </div>
+                    <div class="champion-year">
+                        <div class="year">2024</div>
+                        <div class="champion">T1</div>
+                    </div>
+                    <div class="champion-year">
+                        <div class="year">2023</div>
+                        <div class="champion">T1</div>
+                    </div>
+                    <div class="champion-year">
+                        <div class="year">2022</div>
+                        <div class="champion">DRX</div>
+                    </div>
+                    <div class="champion-year">
+                        <div class="year">2021</div>
+                        <div class="champion">EDG</div>
+                    </div>
+                    <div class="champion-year">
+                        <div class="year">2020</div>
+                        <div class="champion">DWG</div>
+                    </div>
+                    <div class="champion-year">
+                        <div class="year">2019</div>
+                        <div class="champion">FPX</div>
+                    </div>
+                    <div class="champion-year">
+                        <div class="year">2018</div>
+                        <div class="champion">IG</div>
+                    </div>
+                </div>
+                
+                <div class="china-hosting">
+                    <h3>🇨🇳 中国举办历史</h3>
+                    <div class="hosting-timeline">
+                        <div class="hosting-event">
+                            <span class="hosting-year">2025</span>
+                            <span class="hosting-details">S15 · 北京/上海/成都</span>
+                        </div>
+                        <div class="hosting-event">
+                            <span class="hosting-year">2020</span>
+                            <span class="hosting-details">S10 · 上海 (EDG夺冠)</span>
+                        </div>
+                        <div class="hosting-event">
+                            <span class="hosting-year">2017</span>
+                            <span class="hosting-details">S7 · 北京鸟巢</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 英雄联盟全球总决赛S15赛程看板 | Riot Games</p>
+            <p>数据更新时间: <span class="live-time"></span></p>
+            <p>🎮 重回中国 · 锦绣天府安逸四川 🎋</p>
+        </div>
+    </footer>
+
+    <!-- 超级酷炫交互效果系统 -->
+    <script src="interactive-effects.js"></script>
+    <script>
+        // 额外的页面特效初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🚀 英雄联盟S15超级酷炫看板已加载完成！');
+            
+            // 添加额外的页面装饰
+            const decorativeElements = document.createElement('div');
+            decorativeElements.innerHTML = `
+                <style>
+                    .page-sparkle {
+                        position: fixed;
+                        width: 4px;
+                        height: 4px;
+                        background: radial-gradient(circle, rgba(200, 155, 60, 0.8) 0%, transparent 70%);
+                        border-radius: 50%;
+                        pointer-events: none;
+                        z-index: 1000;
+                        animation: sparkleFloat 4s ease-in-out infinite;
+                    }
+                    
+                    @keyframes sparkleFloat {
+                        0%, 100% {
+                            transform: translateY(0) rotate(0deg);
+                            opacity: 0;
+                        }
+                        10% {
+                            opacity: 1;
+                        }
+                        90% {
+                            opacity: 1;
+                        }
+                        100% {
+                            transform: translateY(-100vh) rotate(360deg);
+                            opacity: 0;
+                        }
+                    }
+                </style>
+            `;
+            document.head.appendChild(decorativeElements);
+            
+            // 创建随机闪烁粒子
+            function createSparkle() {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'page-sparkle';
+                sparkle.style.left = Math.random() * window.innerWidth + 'px';
+                sparkle.style.animationDelay = Math.random() * 2 + 's';
+                sparkle.style.animationDuration = (3 + Math.random() * 2) + 's';
+                document.body.appendChild(sparkle);
+                
+                setTimeout(() => {
+                    if (sparkle.parentNode) {
+                        sparkle.remove();
+                    }
+                }, 6000);
+            }
+            
+            // 每隔一段时间创建粒子
+            setInterval(createSparkle, 800);
+            
+            // 实时时间更新
+            function updateTime() {
+                const now = new Date();
+                const timeString = now.toLocaleString('zh-CN', {
+                    year: 'numeric',
+                    month: '2-digit',
+                    day: '2-digit',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit'
+                });
+                const timeElement = document.querySelector('.live-time');
+                if (timeElement) {
+                    timeElement.textContent = timeString;
+                }
+            }
+            
+            updateTime();
+            setInterval(updateTime, 1000);
+            
+            console.log('✨ 所有超级特效已激活！享受极致视觉体验！');
+        });
+    </script>
+    
+    <script>
+        // 动态加载JS文件防止缓存
+        const jsTimestamp = Date.now();
+        const dynamicJS = document.createElement('script');
+        dynamicJS.src = `script.js?v=${jsTimestamp}`;
+        document.body.appendChild(dynamicJS);
+    </script>
+</body>
+</html>
